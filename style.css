@@ -1,4 +1,4 @@
-@font-face { font-family: "Patrick Hand"; src: url(schrift/patrick-hand.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Patrick Hand"; src: url(patrick-hand.woff2) format("woff2"); font-display: swap; }
 
 :root {
   color-scheme: light dark;
@@ -104,15 +104,15 @@ main { flex: 1; min-height: 0; overflow: hidden auto; padding: 0 16px 24px; over
 }
 .paper-bg { position: absolute; inset: 0; z-index: -1; filter: drop-shadow(0 2px 3px rgb(0 0 0 / .3)); transform: rotate(-.4deg); }
 .paper-bg::before {
-  content: ''; position: absolute; inset: 0; background: #f4f0e2 url(img/papier.webp) center top / 420px 840px;
-  --edges: url(img/riss-oben.svg) top / 100% 18px no-repeat, url(img/riss-unten.svg) bottom / 100% 18px no-repeat,
+  content: ''; position: absolute; inset: 0; background: #f4f0e2 url(papier.webp) center top / 420px 840px;
+  --edges: url(riss-oben.svg) top / 100% 18px no-repeat, url(riss-unten.svg) bottom / 100% 18px no-repeat,
     linear-gradient(#000 0 0) center / 100% calc(100% - 35px) no-repeat;
   -webkit-mask: var(--edges); mask: var(--edges);
 }
 main { isolation: isolate; }
 .paper .name, .paper .tag, .paper .blank, .paper .reminder, .paper h2 { font-family: var(--hand); }
 /* Körnung: lässt das Papier durch den Bleistiftstrich scheinen */
-.paper .name, .paper .blank, .paper .reminder, .paper h2, .paper .circle { -webkit-mask: url(img/graphit.png) 0 0 / 107px; mask: url(img/graphit.png) 0 0 / 107px; }
+.paper .name, .paper .blank, .paper .reminder, .paper h2, .paper .circle { -webkit-mask: url(graphit.png) 0 0 / 107px; mask: url(graphit.png) 0 0 / 107px; }
 .paper .name { padding: 2px 3px; margin: 0 -3px; }
 .paper .row { min-height: 48px; margin: 0; background: none; border-radius: 0; }
 .paper .check { min-height: 48px; padding: 4px 4px 4px 0; gap: 10px; }
@@ -135,10 +135,10 @@ main { isolation: isolate; }
 .pad .paper { margin-top: 0; }
 .block { position: absolute; left: 0; right: 0; bottom: calc(100% - 52px); height: 120px; filter: drop-shadow(0 1px 1px rgb(0 0 0 / .35)); transform: rotate(-.4deg); transform-origin: 50% 272px; }
 /* Papierstruktur und Drehpunkt von Block und Naht passen genau zum Zettel, damit alles wie ein Stück aussieht */
-.seam { position: absolute; left: 0; right: 0; top: 30px; height: 34px; pointer-events: none; background: #f4f0e2 url(img/papier.webp) center 4px / 420px 840px; transform: rotate(-.4deg); transform-origin: 50% 174px; }
+.seam { position: absolute; left: 0; right: 0; top: 30px; height: 34px; pointer-events: none; background: #f4f0e2 url(papier.webp) center 4px / 420px 840px; transform: rotate(-.4deg); transform-origin: 50% 174px; }
 .block div {
-  height: 100%; background: #f4f0e2 url(img/papier.webp) center 102px / 420px 840px;
-  --edges: url(img/riss-block.svg) bottom / 100% 18px no-repeat, linear-gradient(#000 0 0) top / 100% calc(100% - 17.5px) no-repeat;
+  height: 100%; background: #f4f0e2 url(papier.webp) center 102px / 420px 840px;
+  --edges: url(riss-block.svg) bottom / 100% 18px no-repeat, linear-gradient(#000 0 0) top / 100% calc(100% - 17.5px) no-repeat;
   -webkit-mask: var(--edges); mask: var(--edges);
 }
 .paper .tear { display: grid; justify-items: center; gap: 6px; width: 100%; min-height: 240px; align-content: center; padding: 20px; cursor: grab; touch-action: none; }
@@ -149,7 +149,7 @@ main { isolation: isolate; }
 /* Zerknüllter Zettel im Flug */
 .flight { position: fixed; z-index: 8; pointer-events: none; isolation: isolate; }
 .crumple { position: absolute; inset: 0; overflow: hidden; }
-.creases { position: absolute; inset: 0; opacity: 0; background: url(img/kugel.webp) center / 112% 112%; mix-blend-mode: multiply; filter: brightness(1.12); }
+.creases { position: absolute; inset: 0; opacity: 0; background: url(kugel.webp) center / 112% 112%; mix-blend-mode: multiply; filter: brightness(1.12); }
 .ball { position: absolute; left: calc(50% - 56px); top: calc(50% - 56px); width: 112px; height: 112px; opacity: 0; filter: drop-shadow(0 4px 5px rgb(0 0 0 / .35)); }
 .paper .bar h2 { font-size: 1.2rem; font-weight: 400; }
 

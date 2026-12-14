@@ -1,9 +1,9 @@
 // Macht die App offline nutzbar. Bei jeder Änderung an der App die VERSION erhöhen,
 // sonst zeigt das Handy weiter den alten Stand.
-const VERSION = 10;
+const VERSION = 11;
 const CACHE = `einkaufsliste-v${VERSION}`;
-const FILES = ['./', 'style.css', 'data.js', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
-  'img/papier.webp', 'img/graphit.png', 'img/kugel.webp', 'img/riss-block.svg', 'img/riss-oben.svg', 'img/riss-unten.svg', 'schrift/patrick-hand.woff2'];
+const FILES = ['./', 'style.css', 'data.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
+  'papier.webp', 'graphit.png', 'kugel.webp', 'riss-block.svg', 'riss-oben.svg', 'riss-unten.svg', 'patrick-hand.woff2'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE)

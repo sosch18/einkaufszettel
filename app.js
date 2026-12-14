@@ -451,7 +451,7 @@ function throwAway(copy, box) {
   Object.assign(copy.style, { position: 'absolute', top: box.top - top + 'px', left: 0, width: box.width + 'px', height: box.height + 'px', margin: 0 });
   const creases = h('div', { class: 'creases' });
   const sheetEl = h('div', { class: 'crumple' }, copy, creases);
-  const ball = h('img', { src: 'img/kugel.webp', alt: '', class: 'ball' });
+  const ball = h('img', { src: 'kugel.webp', alt: '', class: 'ball' });
   const flight = h('div', { class: 'flight', inert: true, 'aria-hidden': 'true' }, sheetEl, ball);
   Object.assign(flight.style, { top: top + 'px', left: box.left + 'px', width: box.width + 'px', height: height + 'px' });
   document.body.append(flight);

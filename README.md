@@ -22,8 +22,8 @@ Danach die angezeigte Adresse in Chrome auf dem Handy öffnen und im Menü **App
 | `data.js` | Läden, Abteilungen und Wörterbuch für die automatische Zuordnung |
 | `app.js` | Logik und Ansichten |
 | `style.css` | Aussehen |
-| `img/` | Knitterpapier und Risskanten des Einkaufszettels |
-| `schrift/` | Handschrift „Patrick Hand“ von Patrick Wagesreiter, SIL Open Font License |
+| `papier.webp`, `graphit.png`, `kugel.webp`, `riss-*.svg` | Knitterpapier und Risskanten des Einkaufszettels |
+| `patrick-hand.woff2` | Handschrift „Patrick Hand“ von Patrick Wagesreiter, SIL Open Font License |
 | `sw.js` | Offline-Modus |
 
 Nach jeder Änderung `VERSION` in `sw.js` erhöhen, sonst bleibt auf dem Handy der alte Stand.
