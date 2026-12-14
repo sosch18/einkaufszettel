@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Einkaufsliste</title>
+  <meta name="description" content="Einkaufsliste, sortiert nach Laden und Abteilung.">
+  <meta name="theme-color" content="#d5dfd9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121815" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preload" href="schrift/patrick-hand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header"></header>
+  <main id="main"></main>
+
+  <form id="add" autocomplete="off">
+    <input id="add-input" type="text" maxlength="80" placeholder="Was brauchst du?" aria-label="Artikel hinzufügen" enterkeyhint="next">
+    <button type="submit" aria-label="Hinzufügen">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+  </form>
+
+  <nav id="nav" aria-label="Hauptmenü">
+    <a href="#/liste"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Listen</span></a>
+    <a href="#/mitnehmen"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Mitnehmen</span><b id="pack-count" hidden></b></a>
+    <a href="#/einstellungen"><svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span>Einstellungen</span></a>
+  </nav>
+
+  <div id="toast" role="status" hidden></div>
+  <dialog id="sheet"></dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
